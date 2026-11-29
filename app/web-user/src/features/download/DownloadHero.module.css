@@ -348,11 +348,41 @@
 
 @media (max-width: 640px) {
   .heroSection {
-    padding-top: calc(var(--nav-height) + var(--space-8));
-    padding-bottom: var(--space-12);
+    padding-top: calc(var(--nav-height) + var(--space-6));
+    padding-bottom: var(--space-10);
   }
 
   .container {
     padding-inline: var(--space-4);
+  }
+
+  .handoffBanner {
+    padding: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+
+  .handoffBackLink {
+    width: 100%;
+    justify-content: center;
+    min-height: 42px;
+  }
+
+  .headline {
+    font-size: clamp(1.9rem, 7.5vw, 2.25rem);
+  }
+
+  .description {
+    font-size: 0.96875rem;
+  }
+
+  .ctaRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primaryCta,
+  .secondaryCopyBtn {
+    width: 100%;
+    min-height: 48px;
   }
 }

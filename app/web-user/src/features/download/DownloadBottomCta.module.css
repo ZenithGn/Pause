@@ -82,4 +82,10 @@
   .banner {
     padding: var(--space-6);
   }
+
+  .ctaButton {
+    width: 100%;
+    justify-content: center;
+    min-height: 48px;
+  }
 }

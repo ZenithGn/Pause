@@ -104,7 +104,30 @@
 }
 
 @media (max-width: 640px) {
+  .footer {
+    padding-block: var(--space-10) max(var(--space-8), env(safe-area-inset-bottom));
+  }
+
   .inner {
     padding-inline: var(--space-4);
+  }
+
+  .topRow {
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .links {
+    gap: var(--space-4) var(--space-6);
+  }
+
+  .link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .divider {
+    margin-block: var(--space-6) var(--space-5);
   }
 }

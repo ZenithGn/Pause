@@ -246,7 +246,8 @@
   }
 
   .toolButton {
-    padding: 0.3rem 0.55rem;
+    min-height: 34px;
+    padding: 0.3rem 0.6rem;
     font-size: 0.72rem;
   }
 }

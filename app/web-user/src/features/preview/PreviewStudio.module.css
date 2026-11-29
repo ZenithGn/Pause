@@ -875,15 +875,89 @@
   }
 }
 
+@media (max-width: 767px) {
+  .stageColumn {
+    height: clamp(220px, 32svh, 280px);
+    min-height: 220px;
+    max-height: 280px;
+  }
+
+  .jumpBar {
+    top: calc(var(--nav-height) + clamp(220px, 32svh, 280px));
+    padding-block: var(--space-2);
+  }
+
+  .sectionStack {
+    scroll-margin-top: calc(var(--nav-height) + clamp(220px, 32svh, 280px) + 56px);
+  }
+
+  .panelHeader {
+    padding-block: var(--space-4) var(--space-3);
+  }
+
+  .panelTitle {
+    font-size: 1.25rem;
+  }
+
+  .panelBody {
+    padding-top: var(--space-4);
+    padding-bottom: max(var(--space-8), env(safe-area-inset-bottom));
+    gap: var(--space-5);
+  }
+
+  .downloadCtaButton {
+    min-height: 48px;
+  }
+}
+
 @media (max-width: 480px) {
-  .templateGrid,
   .optionGrid {
     grid-template-columns: 1fr;
+  }
+
+  .templateGrid {
+    gap: var(--space-2);
+  }
+
+  .templateCard {
+    padding: var(--space-2);
+    gap: var(--space-2);
+  }
+
+  .miniMapStage {
+    height: 110px;
+    padding: var(--space-2);
+  }
+
+  .templateName {
+    font-size: 0.875rem;
+  }
+
+  .toneChip {
+    padding: 0.5rem 0.35rem;
+    font-size: 0.78rem;
+  }
+
+  .slotIconButton {
+    width: 34px;
+    height: 34px;
+  }
+
+  .primarySmallButton,
+  .secondarySmallButton,
+  .ghostDangerButton {
+    min-height: 40px;
   }
 
   .jumpButton {
     font-size: 0.75rem;
     padding-inline: 0.3rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .templateGrid {
+    grid-template-columns: 1fr;
   }
 }
 

@@ -351,3 +351,21 @@
     justify-content: center;
   }
 }
+
+@media (max-width: 640px) {
+  .stageFrame,
+  .loadingSkeleton {
+    height: 315px;
+    border-radius: var(--radius-md);
+  }
+
+  .controlButton {
+    min-height: 38px;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .pillButton {
+    min-height: 36px;
+    padding: 0.35rem 0.78rem;
+  }
+}

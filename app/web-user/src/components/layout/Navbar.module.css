@@ -160,12 +160,12 @@
   display: none;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
   border: 1px solid currentColor;
   background: transparent;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .drawerBackdrop {
@@ -173,20 +173,43 @@
   inset: 0;
   z-index: var(--z-drawer);
   background-color: rgba(17, 17, 17, 0.52);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   display: flex;
   justify-content: flex-end;
+  animation: drawerFadeIn 180ms var(--ease-editorial);
 }
 
 .drawerPanel {
-  width: min(320px, 84vw);
+  width: min(320px, 86vw);
   height: 100%;
   background-color: var(--color-white);
   color: var(--color-ink);
   border-left: 1px solid var(--color-line);
-  padding: var(--space-6);
+  padding: var(--space-5) var(--space-5) max(var(--space-6), env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--space-6);
+  overflow-y: auto;
+  animation: drawerSlideIn 220ms var(--ease-editorial);
+}
+
+@keyframes drawerFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
 }
 
 .drawerHeader {
@@ -216,6 +239,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  min-height: 48px;
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
   font-weight: 500;
@@ -234,6 +258,18 @@
   color: var(--color-white);
   justify-content: center;
   border-radius: var(--radius-full);
+}
+
+.drawerFooter {
+  margin-top: auto;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-line);
+}
+
+.drawerTagline {
+  font-size: 0.8125rem;
+  line-height: var(--leading-snug);
+  color: var(--color-ink-muted);
 }
 
 @media (max-width: 767px) {

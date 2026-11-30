@@ -1025,16 +1025,114 @@
 }
 
 @media (max-width: 640px) {
+  .hero {
+    padding-top: calc(var(--nav-height) + var(--space-5));
+    padding-bottom: var(--space-10);
+  }
+
+  .heroContent {
+    gap: var(--space-4);
+  }
+
+  .heroTitle {
+    font-size: clamp(2rem, 7.5vw, 2.5rem);
+  }
+
+  .heroDescription {
+    font-size: 0.96875rem;
+  }
+
+  .heroActions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+  }
+
+  .heroActions .primaryLightBtn,
+  .heroActions .secondaryGoldBtn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .featuresSection,
+  .processSection,
+  .pricingSection,
+  .ctaSection {
+    padding-block: var(--space-12);
+  }
+
+  .drawerCardPrimary {
+    padding: var(--space-4);
+  }
+
+  .drawerCardTop {
+    flex-wrap: wrap;
+  }
+
+  .drawerMosaic {
+    height: 270px;
+  }
+
+  .drawerSecondaryRow {
+    grid-template-columns: 1fr;
+  }
+
+  .featureRow {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: var(--space-3);
+    padding-block: var(--space-4);
+  }
+
+  .processStepCard {
+    padding: var(--space-4);
+  }
+
+  .templatesShowcase {
+    margin-top: var(--space-8);
+  }
+
   .templatesGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .templateThumbWrap {
+    min-height: 175px;
+  }
+
+  .templateSvg {
+    max-height: 195px;
   }
 
   .pricingGrid {
+    margin-top: var(--space-8);
     grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .pricingCard {
+    padding: var(--space-5);
+  }
+
+  .tierCta {
+    min-height: 46px;
+  }
+
+  .ctaActions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+  }
+
+  .ctaActions .primaryLightBtn,
+  .ctaActions .secondaryGoldBtn {
+    width: 100%;
+    min-height: 48px;
   }
 
   .ctaShowcaseCard {
-    padding: var(--space-6);
+    padding: var(--space-5);
     grid-template-columns: 1fr;
   }
 

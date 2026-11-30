@@ -200,6 +200,12 @@ export function Navbar() {
                 );
               })}
             </nav>
+
+            <div className={styles.drawerFooter}>
+              <p className={styles.drawerTagline}>
+                Dừng lại, lưu giữ, hiện thực hóa kỷ niệm.
+              </p>
+            </div>
           </aside>
         </div>
       ) : null}

@@ -20,7 +20,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 
 export const metadata: Metadata = {
   title: {
-    default: "Pause — Dừng lại, lưu giữ, hiện thực hóa kỷ niệm",
+    default: "Pause — Pause the moment, Keep the feeling",
     template: "%s | Pause",
   },
   description:
